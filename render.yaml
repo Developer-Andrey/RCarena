@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: rc-arena-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Multiplayer_Server/Dockerfile
+    dockerContext: .
